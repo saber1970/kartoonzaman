@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+Sitemap: https://saber1970.github.io/kartoonzaman/sitemap.xml
